@@ -1,0 +1,7 @@
+What should we focus on next?
+Since we’ve finished the customer-facing side, here are a few directions we could take:
+
+Admin & Staff Dashboard: Build out the management interface for your sales reps and installers to track leads and update project statuses.
+Lead Capture Logic: Implement the actual logic to save inquiries from the landing page into your leads table.
+Real-time Logic: Start connecting the dashboard metrics to a real database source (or a more advanced simulation service).
+Test Suite Stabilization: Fix the default tests that were affected by our heavy UI changes to ensure long-term stability.
